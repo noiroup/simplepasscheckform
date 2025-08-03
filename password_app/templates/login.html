@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+    <title>Password Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Welcome</h2>
+    <form method="post">
+        <label for="password">Enter the password:</label><br>
+        <input type="password" name="password" id="password"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    {% if message %}
+        <p><strong>{{ message }}</strong></p>
+    {% endif %}
+</body>
+</html>
